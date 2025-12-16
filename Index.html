@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICWAI 2026 — International Conference on Water Scarcity</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="#">ICWAI<span class="accent">2026</span></a>
+        <nav class="main-nav" id="main-nav">
+            <a href="#about">About</a>
+            <a href="#themes">Themes</a>
+            <a href="#speakers">Speakers</a>
+            <a href="#venue">Venue</a>
+            <a href="#register" class="btn btn-primary">Register</a>
+        </nav>
+        <button class="nav-toggle" id="nav-toggle">☰</button>
+    </div>
+</header>
+
+<!-- HERO SECTION (Background Image in HTML) -->
+<section class="hero" style="background-image:url('Imgs/BG.webp');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+        <h1>International Conference on Water Scarcity</h1>
+        <p class="lead">Water, a Scarce Commodity — Issues, Challenges & Opportunities through Geospatial and GeoAI Approaches</p>
+        <p><strong>Andhra University, Visakhapatnam | ICWAI 2026</strong></p>
+        <div class="hero-buttons">
+            <a href="#register" class="btn btn-primary">Register Now</a>
+            <a href="#themes" class="btn btn-outline">Conference Themes</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="container section">
+    <h2>About ICWAI 2026</h2>
+    <p>
+        ICWAI 2026 focuses on the global challenge of water scarcity and highlights innovative solutions
+        using Geospatial Technologies, Remote Sensing, GIS, and GeoAI approaches.
+    </p>
+</section>
+
+<section id="themes" class="container section">
+    <h2>Conference Themes</h2>
+    <ul class="themes-list">
+        <li>Water Scarcity & Sustainable Management</li>
+        <li>Geospatial & Remote Sensing Applications</li>
+        <li>GeoAI & Machine Learning for Water Resources</li>
+        <li>Climate Change and Hydrological Impacts</li>
+        <li>Groundwater Monitoring & Modelling</li>
+        <li>Smart Water Systems & Digital Twins</li>
+    </ul>
+</section>
+
+<section id="speakers" class="container section">
+    <h2>Keynote Speakers</h2>
+    <div class="speakers-grid">
+        <div class="speaker-card">
+            <img src="https://via.placeholder.com/280x220" alt="Speaker">
+            <h4>Dr. Asha Reddy</h4>
+            <p>GeoAI Researcher</p>
+        </div>
+        <div class="speaker-card">
+            <img src="https://via.placeholder.com/280x220" alt="Speaker">
+            <h4>Prof. Michael Smith</h4>
+            <p>Hydrology Expert</p>
+        </div>
+        <div class="speaker-card">
+            <img src="https://via.placeholder.com/280x220" alt="Speaker">
+            <h4>Dr. Kavitha Rao</h4>
+            <p>Remote Sensing Scientist</p>
+        </div>
+    </div>
+</section>
+
+<section id="venue" class="container section">
+    <h2>Venue</h2>
+    <p><strong>Andhra University, Visakhapatnam, India</strong></p>
+    <img class="venue-img" src="https://via.placeholder.com/900x450?text=Andhra+University+Campus" alt="Venue">
+</section>
+
+<section id="register" class="container section register">
+    <h2>Register for ICWAI 2026</h2>
+    <form id="register-form">
+        <label>Full Name
+            <input type="text" name="name" required>
+        </label>
+        <label>Email
+            <input type="email" name="email" required>
+        </label>
+        <label>Category
+            <select name="ticket">
+                <option>Standard — ₹5000</option>
+                <option>Student — ₹2000</option>
+                <option>Workshop — ₹3000</option>
+            </select>
+        </label>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</section>
+
+<footer class="site-footer">
+    <p>© 2026 ICWAI | Andhra University, Visakhapatnam</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
